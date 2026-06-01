@@ -1,0 +1,15 @@
+[package]
+name = "BlueMoveDex"
+version = "0.0.1"
+published-at = "0xf72bd3b3277929f315b793b669774580baa1e1a32af4740dc797a1c5f5bfd656"
+#published-at = "0xb24b6789e088b876afabca733bed2299fbc9e2d6369be4d1acfa17d8145454d9" -original
+
+[dependencies]
+#Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/mainnet" }
+# Sui is injected automatically by the Sui CLI. Keep the old local path disabled
+# because it is machine-specific and breaks builds when the framework checkout is absent.
+# Sui = { local = "../../../crates/sui-framework/packages/sui-framework" }
+#move_pump = {local = "../move_pump"}
+
+[addresses]
+bluemove_dex = "0x0"
